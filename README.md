@@ -17,11 +17,6 @@ This repository provides:
 - Performance evaluation tools for FPGA deployment  
 - Structured pruning using Surgical Iterative Pruning and Revival (SIPR)  
 
----
-## 🛠️ Hardware Implementation
-
-For the **HDL code** of the SparHiXcel accelerator, please visit the following repository:
-👉 [SparHiXcel HDL (large-output-filter-based)](https://github.com/INRS-ECCoLe/SparHiXcel/tree/large-output-filter-based)
 
 ---
 
